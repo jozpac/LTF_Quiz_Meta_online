@@ -103,7 +103,7 @@ export default function Quiz() {
 
   // Function to build redirect URL with preserved parameters
   const buildRedirectUrl = () => {
-    const baseUrl = "https://lp.viralprofits.yt/get-access";
+    const baseUrl = "https://viralprofits.co/get-access";
     const currentParams = getUrlParams();
 
     if (currentParams) {
